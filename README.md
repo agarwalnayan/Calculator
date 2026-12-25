@@ -6,8 +6,9 @@ A calculator web app built with HTML, CSS and vanilla JavaScript.
 
 - Basic arithmetic: addition, subtraction, multiplication and division
 - Chained calculations using the previous result
-- Calculation history
+- Calculation history panel
 - Light / dark mode toggle
+- Works entirely in the browser — no build step, no dependencies
 
 ## Run locally
 
